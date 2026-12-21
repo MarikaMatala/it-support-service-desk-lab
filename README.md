@@ -7,6 +7,17 @@ The project records practical exercises completed in learning environments and s
 > **Project status:** Work in progress  
 > **Project type:** Independent learning and portfolio project
 
+## My role and responsibilities
+
+I created and maintain this independent learning lab. My responsibilities include selecting learning topics, planning and carrying out practice exercises in simulators or other learning environments, investigating the scenarios, recording the tools and steps used, checking outcomes, and writing the exercise documentation and reflections.
+
+I also maintain the exercise template and repository structure, track actual time where available, and distinguish completed, partial and unsuccessful attempts. The work demonstrates structured learning, troubleshooting methodology and technical communication. Simulator exercises are explicitly practice scenarios and are **not represented as professional IT support employment**.
+
+## Screenshots and demo
+
+There is currently no public interactive demo. Exercise evidence and screenshots are added to the relevant documentation when available and are checked for private or sensitive information before publication.
+
+
 ## Project goals
 
 - Practise structured IT troubleshooting and problem-solving.
