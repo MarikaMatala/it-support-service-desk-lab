@@ -18,6 +18,13 @@ I also maintain the exercise template and repository structure, track actual tim
 There is currently no public interactive demo. Exercise evidence and screenshots are added to the relevant documentation when available and are checked for private or sensitive information before publication.
 
 
+
+## Automated documentation checks
+
+[![Documentation checks](https://github.com/MarikaMatala/it-support-service-desk-lab/actions/workflows/documentation-checks.yml/badge.svg)](https://github.com/MarikaMatala/it-support-service-desk-lab/actions/workflows/documentation-checks.yml)
+
+GitHub Actions checks internal Markdown links in the README, learning notes, exercise documentation and templates. This repository is currently a documentation-focused learning lab rather than a runnable web application, so browser and code-build tests will be added if executable application code is introduced.
+
 ## Project goals
 
 - Practise structured IT troubleshooting and problem-solving.
