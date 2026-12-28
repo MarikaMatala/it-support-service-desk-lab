@@ -42,3 +42,5 @@ Each exercise uses the [exercise template](templates/exercise-template.md) and r
 [![Documentation checks](https://github.com/MarikaMatala/it-support-service-desk-lab/actions/workflows/documentation-checks.yml/badge.svg)](https://github.com/MarikaMatala/it-support-service-desk-lab/actions/workflows/documentation-checks.yml)
 
 GitHub Actions checks internal Markdown links. Code-build and browser tests may be added if executable application code is introduced. External references are credited, and screenshots are reviewed to avoid exposing credentials or personal information.
+
+See the [project roadmap](ROADMAP.md) for completed learning milestones, their purpose and potential future learning directions. The [changelog](CHANGELOG.md) records repository changes.
