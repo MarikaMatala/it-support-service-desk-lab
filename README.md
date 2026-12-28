@@ -2,7 +2,7 @@
 
 An independent learning and portfolio project focused on service desk workflows, troubleshooting, operating systems, networking and technical documentation.
 
-> **Status:** Work in progress. Exercises are practice scenarios completed in learning environments or simulators—not professional IT support employment.
+> Exercises are practice scenarios completed in learning environments or simulators—not professional IT support employment.
 
 ## Start here
 
