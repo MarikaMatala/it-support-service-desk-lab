@@ -4,6 +4,11 @@ An independent learning and portfolio project focused on service desk workflows,
 
 > Exercises are practice scenarios completed in learning environments or simulators—not professional IT support employment.
 
+
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for a Mermaid architecture diagram, component map and data-flow notes.
+
 ## Start here
 
 **[Exercise 01 – Legal Name Change: Account Update](documentation/exercises/helpdesk/01-legal-name-change-account-update.md)** is my first completed ServiceDesk Simulator exercise. It documents the request, investigation, simulated account changes, verification and lessons learned.
